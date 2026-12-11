@@ -36,3 +36,21 @@ Run Veo 3.1 Lite, Seedance 2.5 Flash, Alibaba HappyWan, and FLUX 3.1 Video direc
 
 - [genmagic.co/affiliates](https://genmagic.co/affiliates?utm_source=github&utm_medium=repo&utm_campaign=comfyui-video-workflows) - 15% cash on first 30 days + 10% credit months 2-12.
 - [genmagic.co/pricing](https://genmagic.co/pricing?utm_source=github&utm_medium=repo&utm_campaign=comfyui-video-workflows) - Pay-as-you-go credit packs ($5 to $1,000).
+## Official SDKs, CLI & MCP (`genmagic@0.2.0`)
+
+Prefer code, CLI, or an AI coding agent alongside visual workflows? Every tool shares the exact same `GENMAGIC_API_KEY` and pay-as-you-go balance (or Annual Pro `$180/yr` -> `$216` credit / Studio `$490/yr` -> `$588` credit):
+
+```bash
+# Python SDK, CLI & built-in MCP server
+pip install genmagic
+uvx --from genmagic genmagic-mcp
+
+# JavaScript / TypeScript SDK & CLI
+npm install genmagic
+
+# LangChain / LangGraph & Flowise packages
+pip install langchain-genmagic
+npm install langchain-genmagic flowise-genmagic
+```
+
+Get your instant `$0.50` starter API key at [genmagic.co/get-api-key](https://genmagic.co/get-api-key?utm_source=github&utm_medium=repo&utm_campaign=sdk-020).
