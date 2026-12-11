@@ -1,0 +1,82 @@
+{
+  "last_node_id": 2,
+  "last_link_id": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "GenMagicVideo",
+      "pos": [
+        120,
+        140
+      ],
+      "size": [
+        420,
+        280
+      ],
+      "order": 0,
+      "mode": 0,
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            1
+          ]
+        },
+        {
+          "name": "url",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "Cinematic slow tracking shot through a sunlit specialty coffee roastery, steam rising from freshly roasted beans, warm natural ambience",
+        "google/veo-3.1-lite",
+        "16:9",
+        6,
+        "720p",
+        true
+      ]
+    },
+    {
+      "id": 2,
+      "type": "SaveVideo",
+      "pos": [
+        620,
+        140
+      ],
+      "size": [
+        320,
+        140
+      ],
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 1
+        }
+      ],
+      "widgets_values": [
+        "genmagic_veo31_t2v_audio"
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "genmagic_workflow": "veo31_t2v_audio"
+  },
+  "version": 0.4
+}
