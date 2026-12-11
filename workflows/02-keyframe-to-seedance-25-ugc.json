@@ -1,0 +1,132 @@
+{
+  "last_node_id": 3,
+  "last_link_id": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "GenMagicImage",
+      "pos": [
+        80,
+        140
+      ],
+      "size": [
+        380,
+        220
+      ],
+      "order": 0,
+      "mode": 0,
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1
+          ]
+        },
+        {
+          "name": "url",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "Photorealistic opening frame: Handheld vertical creator showcase holding a frosted glass vitamin C serum bottle in morning bathroom sunlight, smooth natural hand motion",
+        "google/gemini-nano-banana-2.1",
+        "1024x1024",
+        1,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "type": "GenMagicVideo",
+      "pos": [
+        540,
+        140
+      ],
+      "size": [
+        420,
+        280
+      ],
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "url",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "Handheld vertical creator showcase holding a frosted glass vitamin C serum bottle in morning bathroom sunlight, smooth natural hand motion",
+        "bytedance/seedance-2.5-flash",
+        "9:16",
+        5,
+        "720p",
+        true
+      ]
+    },
+    {
+      "id": 3,
+      "type": "SaveVideo",
+      "pos": [
+        1040,
+        140
+      ],
+      "size": [
+        320,
+        140
+      ],
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 2
+        }
+      ],
+      "widgets_values": [
+        "genmagic_seedance25_i2v_ugc"
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      2,
+      0,
+      3,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "genmagic_workflow": "seedance25_i2v_ugc"
+  },
+  "version": 0.4
+}
