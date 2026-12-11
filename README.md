@@ -1,0 +1,38 @@
+# GenMagic ComfyUI Video Workflows
+
+4 ready-to-load **ComfyUI** `.json` workflows built for the official [`genmagic` ComfyUI node pack](https://registry.comfy.org/nodes/genmagic) (`GenMagicImage` + `GenMagicVideo`).
+
+Run Veo 3.1 Lite, Seedance 2.5 Flash, Alibaba HappyWan, and FLUX 3.1 Video directly inside ComfyUI without local VRAM bottlenecks, paid per second from one API balance.
+
+## Included Workflows
+
+1. `workflows/01-veo-31-lite-text-to-video-audio.json` - Text-to-Video with native audio (`google/veo-3.1-lite`).
+2. `workflows/02-keyframe-to-seedance-25-ugc.json` - Nano Banana 2.1 keyframe -> Seedance 2.5 Flash 9:16 UGC clip.
+3. `workflows/03-flux-31-4k-product-spin.json` - Keyframe -> FLUX 3.1 Video 1080p/4K product turntable showcase.
+4. `workflows/04-happywan-long-scene-audio.json` - 10s+ cinematic shot with `alibaba/happywan` + native audio.
+
+## Install in ComfyUI
+
+1. Install `genmagic` from **ComfyUI Manager** or `comfy node registry-install genmagic`.
+2. Export `GENMAGIC_API_KEY` from [genmagic.co/get-api-key](https://genmagic.co/get-api-key?utm_source=github&utm_medium=repo&utm_campaign=comfyui-video-workflows).
+3. Drag any `.json` file from `workflows/` onto the ComfyUI canvas and queue prompt.
+
+## Live Served Video Models
+
+| Model ID | Best For | Resolutions | Durations | Native Audio | Starting Price |
+|---|---|---|---|---|---|
+| `google/veo-3.1-lite` | Fast high-volume clips, first+last frame | 720p, 1080p | 4s, 6s, 8s | Yes | $0.045/sec (720p) |
+| `google/veo-3.1-fast` | Crisp 1080p/4K commercial shots | 720p, 1080p, 4K | 4s, 6s, 8s | Yes | $0.12/sec (720p) |
+| `x-ai/grok-imagine-video-1.5-lite` | Ultra-low-cost batch shorts & drafts | 480p, 720p, 1080p | 1s-15s | Yes | $0.03/sec (480p) |
+| `alibaba/happywan` | Consistent characters & up to 45s clips | 480p, 720p, 1080p | 2s-45s | Yes | $0.075/sec (480p) |
+| `bytedance/seedance-2.0-fast` | Dynamic motion & product ads | 480p, 720p | 4s-15s | Yes | $0.081/sec (480p) |
+| `bytedance/seedance-2.5-flash` | Multi-reference consistent characters | 480p, 720p | 4s-30s | Yes | $0.101/sec (480p) |
+| `black-forest-labs/flux-3-1-video` | High-detail 1080p-4K product visuals | 720p, 1080p, 2K, 4K | 5s-20s | Yes | $0.09/sec (720p) |
+| `runway/gen-4.5` | Cinematic camera control | 720p | 2s-10s | No | $0.18/sec (720p) |
+| `minimax/hailuo-2.3` | Stylized character motion | 1080p | 6s, 10s | No | $0.123/sec (1080p) |
+
+
+## Affiliate Program & Agency Credit Packs
+
+- [genmagic.co/affiliates](https://genmagic.co/affiliates?utm_source=github&utm_medium=repo&utm_campaign=comfyui-video-workflows) - 15% cash on first 30 days + 10% credit months 2-12.
+- [genmagic.co/pricing](https://genmagic.co/pricing?utm_source=github&utm_medium=repo&utm_campaign=comfyui-video-workflows) - Pay-as-you-go credit packs ($5 to $1,000).
