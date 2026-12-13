@@ -1,0 +1,104 @@
+{
+  "last_node_id": 3,
+  "last_link_id": 2,
+  "extra": {
+    "title": "Ecommerce Studio Backdrop Swap (FLUX 3 + Seedance via GenMagic)",
+    "requires": "GENMAGIC_API_KEY (install GenMagic node via ComfyUI Manager or https://registry.comfy.org/nodes/genmagic)",
+    "get_api_key": "https://genmagic.co/get-api-key?utm_source=github&utm_medium=workflow-template&utm_campaign=09-ecommerce-studio-backdrop-swap-flux3",
+    "docs": "https://genmagic.co/developers?utm_source=github&utm_medium=workflow-template&utm_campaign=09-ecommerce-studio-backdrop-swap-flux3"
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "type": "GenMagicImageNode",
+      "pos": [
+        120,
+        180
+      ],
+      "widgets_values": [
+        "google/gemini-nano-banana-2.1",
+        "Luxury skincare bottle on travertine stone with soft morning caustic shadows, subtle camera dolly",
+        "1024x1792",
+        "{{GENMAGIC_API_KEY}}"
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE_URL",
+          "type": "STRING",
+          "links": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "GenMagicVideoNode",
+      "pos": [
+        480,
+        180
+      ],
+      "inputs": [
+        {
+          "name": "image_url",
+          "type": "STRING",
+          "link": 1
+        }
+      ],
+      "widgets_values": [
+        "bytedance/seedance-2.5",
+        "Luxury skincare bottle on travertine stone with soft morning caustic shadows, subtle camera dolly",
+        "9:16",
+        6,
+        true,
+        "{{GENMAGIC_API_KEY}}"
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO_URL",
+          "type": "STRING",
+          "links": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "GenMagicSaveMedia",
+      "pos": [
+        860,
+        180
+      ],
+      "inputs": [
+        {
+          "name": "media_url",
+          "type": "STRING",
+          "link": 2
+        }
+      ],
+      "widgets_values": [
+        "output/09-ecommerce-studio-backdrop-swap-flux3.mp4"
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "STRING"
+    ],
+    [
+      2,
+      2,
+      0,
+      3,
+      0,
+      "STRING"
+    ]
+  ],
+  "version": 0.4
+}
