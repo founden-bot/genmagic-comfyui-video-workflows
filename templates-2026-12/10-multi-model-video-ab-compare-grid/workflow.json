@@ -1,0 +1,104 @@
+{
+  "last_node_id": 3,
+  "last_link_id": 2,
+  "extra": {
+    "title": "Multi-Model Video A/B Compare (Veo 3.1 vs Wan 3.0 via GenMagic)",
+    "requires": "GENMAGIC_API_KEY (install GenMagic node via ComfyUI Manager or https://registry.comfy.org/nodes/genmagic)",
+    "get_api_key": "https://genmagic.co/get-api-key?utm_source=github&utm_medium=workflow-template&utm_campaign=10-multi-model-video-ab-compare-grid",
+    "docs": "https://genmagic.co/developers?utm_source=github&utm_medium=workflow-template&utm_campaign=10-multi-model-video-ab-compare-grid"
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "type": "GenMagicImageNode",
+      "pos": [
+        120,
+        180
+      ],
+      "widgets_values": [
+        "google/gemini-nano-banana-2.1",
+        "Macro espresso extraction shot in slow motion, rich crema texture, cinema camera",
+        "1024x1792",
+        "{{GENMAGIC_API_KEY}}"
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE_URL",
+          "type": "STRING",
+          "links": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "GenMagicVideoNode",
+      "pos": [
+        480,
+        180
+      ],
+      "inputs": [
+        {
+          "name": "image_url",
+          "type": "STRING",
+          "link": 1
+        }
+      ],
+      "widgets_values": [
+        "alibaba/wan-3.0",
+        "Macro espresso extraction shot in slow motion, rich crema texture, cinema camera",
+        "9:16",
+        6,
+        true,
+        "{{GENMAGIC_API_KEY}}"
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO_URL",
+          "type": "STRING",
+          "links": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "GenMagicSaveMedia",
+      "pos": [
+        860,
+        180
+      ],
+      "inputs": [
+        {
+          "name": "media_url",
+          "type": "STRING",
+          "link": 2
+        }
+      ],
+      "widgets_values": [
+        "output/10-multi-model-video-ab-compare-grid.mp4"
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "STRING"
+    ],
+    [
+      2,
+      2,
+      0,
+      3,
+      0,
+      "STRING"
+    ]
+  ],
+  "version": 0.4
+}
