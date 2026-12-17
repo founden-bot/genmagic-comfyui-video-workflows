@@ -33,6 +33,10 @@ Run Veo 3.1 Lite, Seedance 2.5 Flash, Alibaba HappyWan, and FLUX 3.1 Video direc
 
 
 ## Affiliate Program & Agency Credit Packs
+- **Monthly API Plans (+12% free credit + 12% Auto Top-Up bonus):** Pro (## Affiliate Program & Agency Credit Packs
+8/mo -> $20 credit), Studio ($49/mo -> $55 credit), and Team & Agency (## Affiliate Program & Agency Credit Packs
+49/mo -> ## Affiliate Program & Agency Credit Packs
+67 credit) with 60-day rollover, up to 25 free team seats, and VAT/tax-ID invoices: [genmagic.co/pricing#plans](https://genmagic.co/pricing#plans?utm_source=github&utm_medium=repo&utm_campaign=comfyui-video-workflows)
 
 - [genmagic.co/affiliates](https://genmagic.co/affiliates?utm_source=github&utm_medium=repo&utm_campaign=comfyui-video-workflows) - 15% cash on first 30 days + 10% credit months 2-12.
 - [genmagic.co/pricing](https://genmagic.co/pricing?utm_source=github&utm_medium=repo&utm_campaign=comfyui-video-workflows) - Pay-as-you-go credit packs ($5 to $1,000).
