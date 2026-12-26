@@ -104,3 +104,7 @@ claude mcp add genmagic -e GENMAGIC_API_KEY=gm_live_YOUR_KEY -- npx -y genmagic-
 - **Zero-code bulk video & image uploader:** [genmagic.co/bulk-ai-video-generator](https://genmagic.co/bulk-ai-video-generator?utm_source=github&utm_medium=repo&utm_campaign=batch-api)
 - **Zero-signup commercial showcase templates & ROI estimator:** [genmagic.co/commercial-templates](https://genmagic.co/commercial-templates?utm_source=github&utm_medium=repo&utm_campaign=batch-api)
 - **Live video API per-second pricing (Seedance 2.6, Kling 4.5, Veo 3.1, Wan 3.0, Muse Video 2):** [genmagic.co/video-api-pricing](https://genmagic.co/video-api-pricing?utm_source=github&utm_medium=repo&utm_campaign=batch-api)
+
+## Live Gradio / Hugging Face Space Batch Playground
+
+Run the interactive multi-model cost estimator and BYOK playground in [`gradio-batch-playground/`](./gradio-batch-playground/README.md) (fetches live prices for 470+ models from `https://genmagic.co/api/v1/models`, generates Python `genmagic==0.5.1` and REST Batch API snippets, and runs images with your own key from https://genmagic.co/get-api-key).
