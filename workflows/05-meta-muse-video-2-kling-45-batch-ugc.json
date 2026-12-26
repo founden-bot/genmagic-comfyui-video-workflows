@@ -1,0 +1,94 @@
+{
+  "id": "e4c81a2d-5b11-4f92-9c31-7a91c52d4e11",
+  "revision": 0,
+  "last_node_id": 2,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "GenMagicBatch",
+      "pos": [
+        120,
+        140
+      ],
+      "size": [
+        440,
+        420
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "batch_id",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "urls_json",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "info",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "GenMagicBatch"
+      },
+      "widgets_values": [
+        "Creator unboxing a matte ceramic pour-over kettle on a sunlit oak kitchen counter, natural handheld camera, subtle steam rising\nClose-up lifestyle shot of matte black wireless earbuds snapping into their charging case on a linen desk, soft morning sunlight\nAthletic runner lacing bright neon trail shoes on wet forest stone at dawn, crisp slow motion, realistic natural audio",
+        "video",
+        "meta/muse-video-2",
+        "9:16",
+        5,
+        "720p",
+        "model default",
+        500,
+        true,
+        false,
+        0,
+        "Meta Muse Video 2 UGC Batch",
+        "Natural daylight, authentic handheld commercial framing, crisp texture",
+        ""
+      ]
+    },
+    {
+      "id": 2,
+      "type": "Note",
+      "pos": [
+        600,
+        140
+      ],
+      "size": [
+        360,
+        260
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {},
+      "widgets_values": [
+        "Meta Muse Video 2 / Kling 4.5 Spend-Capped UGC Batch\n\n1. estimate_only is ON by default so your first queue is a $0 dry-run price check.\n2. Toggle estimate_only OFF to run the batch under the $5.00 spend cap (max_total_cents = 500).\n3. Swap model to kwaivgi/kling-v4.5-preview, alibaba/wan-3.0, or google/veo-3.1-lite to compare on the exact same balance.\n4. Compare pay-as-you-go vs subscriptions: https://genmagic.co/vs/kling and https://genmagic.co/batch-video-api"
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1,
+      "offset": [
+        0,
+        0
+      ]
+    }
+  },
+  "version": 0.4
+}
