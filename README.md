@@ -1,8 +1,8 @@
 # GenMagic ComfyUI Video Workflows
 
-4 ready-to-load **ComfyUI** `.json` workflows built for the official [`genmagic` ComfyUI node pack](https://registry.comfy.org/nodes/genmagic) (`GenMagicImage` + `GenMagicVideo`).
+7 ready-to-load **ComfyUI** `.json` workflows built for the official [`genmagic` ComfyUI node pack](https://registry.comfy.org/nodes/genmagic) (`GenMagicImage`, `GenMagicVideo`, and `GenMagicBatch` v1.2.1 with free dry-run quotes and hard spend caps).
 
-Run Veo 3.1 Lite, Seedance 2.5 Flash, Alibaba HappyWan, and FLUX 3.1 Video directly inside ComfyUI without local VRAM bottlenecks, paid per second from one API balance.
+Run Meta Muse Video 2, Kling 4.5, Veo 3.1 Lite, Seedance 2.6 & 2.5, Alibaba Wan 3.0 & HappyWan, FLUX 3.1 Video, and Google Nano Banana 3 directly inside ComfyUI without local VRAM bottlenecks, paid per second or per image from one API balance.
 
 ## Included Workflows
 
@@ -10,6 +10,9 @@ Run Veo 3.1 Lite, Seedance 2.5 Flash, Alibaba HappyWan, and FLUX 3.1 Video direc
 2. `workflows/02-keyframe-to-seedance-25-ugc.json` - Nano Banana 2.1 keyframe -> Seedance 2.5 Flash 9:16 UGC clip.
 3. `workflows/03-flux-31-4k-product-spin.json` - Keyframe -> FLUX 3.1 Video 1080p/4K product turntable showcase.
 4. `workflows/04-happywan-long-scene-audio.json` - 10s+ cinematic shot with `alibaba/happywan` + native audio.
+5. `workflows/05-meta-muse-video-2-kling-45-batch-ugc.json` - Spend-capped `GenMagicBatch` UGC video reels (`meta/muse-video-2`, swappable to `kwaivgi/kling-v4.5-preview` or `alibaba/wan-3.0`) with `$0` dry-run quote.
+6. `workflows/06-nano-banana-3-ecommerce-batch-pack.json` - Spend-capped `GenMagicBatch` e-commerce packshots (`google/gemini-nano-banana-3`, swappable to `meta/muse-image-2`).
+7. `workflows/batch_product_reels.json` - Multi-prompt `GenMagicBatch` Seedance 2.6 Flash 9:16 product reels with `max_total_cents` budget cap.
 
 ## Install in ComfyUI
 
