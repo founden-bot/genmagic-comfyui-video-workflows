@@ -172,7 +172,7 @@ def estimate_batch(category: str, model_choice: str, duration_sec: int, resoluti
     else:
         pack = 5 if total_usd <= 5 else 10 if total_usd <= 10 else 25
         plan_note = (
-            f"Fits in a **${pack} pay-as-you-go pack** (never expires, no subscription), "
+            f"Fits in a **${pack} pay-as-you-go pack** (valid for 12 months, no subscription), "
             f"or start with **$0.50 free credit** on signup."
         )
 
