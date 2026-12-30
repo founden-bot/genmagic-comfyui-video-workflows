@@ -128,3 +128,13 @@ Need to render **12 to 100 video clips or images in one API request** with `esti
 - **Live pricing matrix script (no API key needed):** `GET https://genmagic.co/api/v1/models` (`xai/grok-imagine-video` $0.075/s, `wan/wan-3.0-i2v-fast` $0.08/s, `google/veo-3.1-lite` $0.09/s w/ audio, `bytedance/seedance-2.6-fast` $0.10/s w/ audio, `kuaishou/kling-4.5-preview` $0.20/s w/ audio, `recraft/remove-background` $0.015/cutout, `google/lyria-4` $0.15/song).
 - **23 live Batch SDK/agent/CMS packages:** `genmagic` (npm 0.5.0 / PyPI 0.5.1), `genmagic-mcp@1.1.0`, `n8n-nodes-genmagic@0.2.0`, `genmagic-ai-provider@0.2.1`, `genmagic-tanstack-ai@0.2.0`, `langchain-genmagic@1.1.0`, `openai-agents-genmagic@1.1.0`, `claude-agent-sdk-genmagic@1.1.0`, `mastra-genmagic@1.1.0`, `llamaindex-genmagic@1.1.0`, `google-adk-genmagic@1.1.0`, `crewai-genmagic@1.1.0`, `pydantic-ai-genmagic@1.1.0`, `agno-genmagic@1.1.0`, `flowise-genmagic@1.1.0`, `directus-extension-genmagic@1.1.0`, `sanity-plugin-genmagic@1.1.0`, `genmagic-pi@0.2.0`.
 - **Batch API docs & $0.50 free verified starter credit:** [genmagic.co/batch-video-api](https://genmagic.co/batch-video-api?utm_source=github&utm_medium=workflow-repo) | [genmagic.co/get-api-key](https://genmagic.co/get-api-key?utm_source=github&utm_medium=workflow-repo)
+
+## New Commercial Agency Workflows (Dec 30, 2026 - v1.3.0)
+
+- **`commercial_ad_variants_muse_video_2.json`**: Multi-variant 9:16 commercial product spots on **Meta Muse Video 2** ($0.045/s with audio, ~$0.225 per 5s clip) with `$0` dry-run estimation (`estimate_only: true`) and a $2.50 spend cap.
+- **`agency_kling45_ugc_batch.json`**: Multi-clip 9:16 UGC social ads on **Kling 4.5 Preview** ($0.0672/s with audio, ~$0.336 per 5s clip) under a $4.00 spend cap.
+
+**Live Campaign Estimator & Funding:**
+- Interactive 43-Model Agency Cost Estimator: [founden-bot.github.io/ai-video-agency-kit](https://founden-bot.github.io/ai-video-agency-kit/)
+- Pay-per-result credit packs from $5 (12-month validity, instant PDF VAT invoice, Holiday +20% bonus through Jan 1): [genmagic.co/pricing](https://genmagic.co/pricing?utm_source=comfyui-workflows&utm_medium=github&utm_campaign=v130-commercial)
+- Studio ($49/mo, $490/yr) & Team/Agency ($149/mo, $1,490/yr) plans unlocking 100-item Batch API runs: [genmagic.co/agencies](https://genmagic.co/agencies?utm_source=comfyui-workflows&utm_medium=github&utm_campaign=v130-commercial)
