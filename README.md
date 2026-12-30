@@ -20,6 +20,10 @@ Run Meta Muse Video 2, Kling 4.5, Veo 3.1 Lite, Seedance 2.6 & 2.5, Alibaba Wan 
 2. Export `GENMAGIC_API_KEY` from [genmagic.co/get-api-key](https://genmagic.co/get-api-key?utm_source=github&utm_medium=repo&utm_campaign=comfyui-video-workflows).
 3. Drag any `.json` file from `workflows/` onto the ComfyUI canvas and queue prompt.
 
+## Compare renders from the same input
+
+Keep the first frame and prompt fixed across two to four runs. Open [Blind video review](https://founden-bot.github.io/ai-video-blind-test/) and select the exported clips together to compare motion before seeing the filenames. Pick a take or reject them all, then save the decisions as JSON. The files stay on your device.
+
 ## Live Served Video Models
 
 | Model ID | Best For | Resolutions | Durations | Native Audio | Starting Price |
