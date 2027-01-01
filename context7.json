@@ -1,0 +1,6 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "GenMagic ComfyUI AI Video & Batch Workflows",
+  "description": "Importable ComfyUI workflows for Kling 4.5, Seedance 2.6, Meta Muse Video 2, Nano Banana 3, and 100-item spend-capped batches on GenMagic API.",
+  "folders": ["."]
+}
